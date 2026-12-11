@@ -1,0 +1,7 @@
+random_seed: 42
+max_training_rows: 300000
+validation_size: 0.2
+test_size: 0.2
+minimum_promotion_pr_auc: 0.01
+minimum_promotion_recall: 0.5
+use_smote: false

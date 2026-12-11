@@ -1,0 +1,5 @@
+seed: 42
+max_rows: 300000
+test_size: 0.2
+validation_size: 0.2
+use_smote: false

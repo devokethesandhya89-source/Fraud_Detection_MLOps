@@ -1,0 +1,12 @@
+target: isFraud
+categorical_features:
+  - type
+numeric_features:
+  - step
+  - amount
+  - oldbalanceOrg
+  - newbalanceOrig
+  - oldbalanceDest
+  - newbalanceDest
+  - errorBalanceOrig
+  - errorBalanceDest

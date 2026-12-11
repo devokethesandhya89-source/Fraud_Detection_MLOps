@@ -1,0 +1,8 @@
+data_drift:
+  psi_watch: 0.1
+  psi_drift: 0.2
+  reference_path: data/reference/reference.csv
+prediction_drift:
+  comparison_window: 200
+  baseline_window: 800
+  absolute_rate_change: 0.1

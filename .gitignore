@@ -1,0 +1,32 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+frontend/node_modules/
+frontend/dist/
+artifacts/*.db
+artifacts/*.db-shm
+artifacts/*.db-wal
+artifacts/metrics/*.json
+artifacts/reports/eda_summary.json
+models/candidates/
+models/production/*.joblib
+models/production/*.json
+mlruns/
+mlartifacts/
+.dvc/cache//PS_20174392719_1491204439457_log.csv
+/data/raw/*.csv
+
+# Exclude large dataset
+/PS_20174392719_1491204439457_log.csv
+/data/raw/*.csv
+
+# Exclude large dataset
+/PS_20174392719_1491204439457_log.csv
+/data/raw/*.csv

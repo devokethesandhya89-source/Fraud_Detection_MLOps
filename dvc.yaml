@@ -1,0 +1,30 @@
+stages:
+  eda:
+    cmd: python -m scripts.eda
+    deps:
+      - scripts/eda.py
+      - ml/data/ingestion.py
+      - data/raw/PS_20174392719_1491204439457_log.csv
+    outs:
+      - artifacts/reports/fraud_class_distribution.csv
+      - artifacts/reports/fraud_rate_by_transaction_type.csv
+      - artifacts/reports/eda_summary.json
+  train:
+    cmd: python -m ml.models.train --max-rows 300000
+    deps:
+      - ml/models/train.py
+      - ml/data/preprocessing.py
+      - ml/features/feature_engineering.py
+      - data/raw/PS_20174392719_1491204439457_log.csv
+    params:
+      - params.yaml:
+          - seed
+          - max_rows
+          - use_smote
+    outs:
+      - models/production
+      - models/candidates
+      - data/reference/reference.csv
+    metrics:
+      - artifacts/metrics/evaluation.json:
+          cache: false
